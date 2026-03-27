@@ -1,0 +1,100 @@
+.footer {
+    margin-top: 60px;
+    border-radius: 20px 20px 0 0;
+    padding: 60px 0 20px 0;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+@media (min-width: 768px) {
+    .footer-content {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 20px;
+    }
+}
+
+.footer-brand h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    color: var(--color-text-light);
+    opacity: 0.8;
+}
+
+.footer-contact h3 {
+    color: var(--color-gold-light);
+    margin-bottom: 20px;
+    font-family: var(--font-main);
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.contact-item a {
+    color: var(--color-text-light);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-item a:hover {
+    color: var(--color-gold);
+}
+
+.icon-gold {
+    color: var(--color-gold);
+}
+
+.icon-pink {
+    color: var(--color-pink-dark);
+}
+
+.footer-delivery {
+    display: flex;
+    align-items: center;
+}
+
+.delivery-badge {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: rgba(212, 175, 55, 0.1);
+    border: 1px solid var(--color-gold);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.delivery-badge strong {
+    display: block;
+    color: var(--color-gold-light);
+    margin-bottom: 5px;
+}
+
+.delivery-badge p {
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+    opacity: 0.8;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--color-text-light);
+    opacity: 0.7;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
